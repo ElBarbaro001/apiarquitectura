@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "API Productos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/health"
+      }
+    },
+    {
+      "name": "Listar productos",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/productos"
+      }
+    },
+    {
+      "name": "Crear producto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Laptop\", \"descripcion\": \"Ultrabook\", \"precio\": 3500.99}"
+        },
+        "url": "http://localhost:3000/api/productos"
+      }
+    },
+    {
+      "name": "Obtener producto",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/productos/1"
+      }
+    },
+    {
+      "name": "Actualizar producto",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Laptop Pro\", \"descripcion\": \"14 pulgadas\", \"precio\": 4200.5}"
+        },
+        "url": "http://localhost:3000/api/productos/1"
+      }
+    },
+    {
+      "name": "Eliminar producto",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/productos/1"
+      }
+    }
+  ]
+}
